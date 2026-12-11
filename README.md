@@ -1,9 +1,9 @@
 # WorkFinaleDiferential
 
 # ¿Cuanto aumentará la tarifa final de la factura  (cop/kwh) de luz  entre noviembre del 2026 y noviembre del 2027 en un hogar (estrato 4) tomando como referencia las tarifas emitidas por la Chec de los años anteriores al 2027 (usando un modelo predictivo) ?
-|-|-|-|
+|-----------------|---------------------------------------------|
 | linea de codigo | https://colab.research.google.com/drive/1bvLG6UJN1PnWjsfFruy0Er6a-bKEmSHO?usp=sharing |
-|-|-|-|
+|-----------------|---------------------------------------------|
 
 <img width="1190" height="890" alt="image" src="https://github.com/user-attachments/assets/b09b27f8-e3d6-4878-ba34-4790154c1197" />
 
